@@ -1,0 +1,27 @@
+# --- Learner workspace & progress (keep the course template clean) ---
+# The project you build during the course. Fork the repo and remove this line
+# if you want to commit your own progress.
+/taskmanager/
+
+# Your local progress tracking, written by the tutor skills.
+/.tutor/
+
+# --- Java / Gradle build output ---
+# (applies to solutions/ snapshots and any taskmanager/ build artifacts)
+**/build/
+**/.gradle/
+**/bin/
+*.class
+
+# --- IDE / editor ---
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+.settings/
+.classpath
+.project
+.DS_Store
+
+# --- Logs ---
+*.log
